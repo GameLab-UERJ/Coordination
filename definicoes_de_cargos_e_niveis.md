@@ -310,14 +310,14 @@ graph TD
     LCRI --> GAMEDESIGN[Game Designer ]
     LCRI --> LEVELDESIGN[Level Designer ]
     LCRI --> UIDESIGN[UI/UX Designer ]
+    LCRI --> UIDESIGN[Sound Designer ]
     
     %% Arte
     LART --> ARTPIXEL[Artista Pixel Art]
     LART --> ART2D[Artista Digital]
-    LART --> ARTUI[Artista UI/UX]
     LART --> ART3D[Modelador 3D]
-    LART --> ARTANIM[Animador]
-    LART --> ARTSOM[Líder de Som e Música]
+    LART --> ARTSOM[Músico]
+    LART --> ARTSOM[Escritor]
     
     %% Comunicação
     LCOM --> COMREDE[Comunicador Rede Social]
