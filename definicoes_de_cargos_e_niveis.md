@@ -168,7 +168,7 @@ A progressão de nível não é automática e depende de resultado em prova de n
 
 ```mermaid
 graph TD
-    LTEST[Hierarquia Básica] --> TESTESENIOR[Sênior]
+    LTEST[Líder] --> TESTESENIOR[Sênior]
     LTEST --> TESTEPLENO[Pleno]
     
     TESTESENIOR  --> TESTEJUNIOR[Júnior]
