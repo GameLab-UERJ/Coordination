@@ -165,16 +165,22 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 Todos os cargos seguem a mesma **escala de níveis**, que representa o grau de autonomia, impacto e responsabilidade do membro dentro do projeto:
 
 - Estagiário(a)
-- Júnior I
-- Júnior II
-- Júnior III
-- Pleno I
-- Pleno II
-- Pleno III
-- Pleno IV
+- Júnior 
+- Pleno 
 - Sênior
+- Líder
 
-A progressão de nível não é automática e depende de resultado em prova de nivelamento semestral, ou indicação por supervisor através de **avaliação técnica, comportamental e de impacto no projeto**
+A progressão de nível não é automática e depende de resultado em prova de nivelamento, ou indicação por supervisor através de **avaliação técnica, comportamental e de impacto no projeto**
+
+```mermaid
+graph TD
+    LTEST[Hierarquia Básica] --> TESTESENIOR[Sênior]
+    LTEST --> TESTEPLENO[Pleno]
+    
+    TESTESENIOR  --> TESTEJUNIOR[Júnior]
+    TESTEPLENO   --> TESTEESTAGIO[Estagiário]
+    
+```
 
 ---
 
@@ -182,127 +188,95 @@ A progressão de nível não é automática e depende de resultado em prova de n
 
 **Perfil geral:** Formação inicial e aprendizado orientado.
 
-- Executa tarefas simples e bem delimitadas
-- Atua sempre sob supervisão direta
 - Aprende ferramentas, pipeline e processos do GameLab
+- Executa tarefas simples e bem delimitadas sob supervisão direta
 - Participa das reuniões principalmente para aprendizado
 - Não toma decisões técnicas ou criativas relevantes
 
 **Autonomia:** Muito baixa  
-**Impacto:** Baixo e supervisionado
+**Impacto:** Baixo e supervisionado  
+**Supervisor:** Pleno
 
 ---
 
-### 4.2 Júnior I
+### 4.2 Júnior
 
 **Perfil geral:** Execução guiada.
 
-- Executa tarefas simples de forma consistente
+- Executa tarefas simples de forma consistente e de baixa complexidade
 - Compreende o fluxo básico de trabalho
-- Necessita de instruções claras e revisões frequentes
-- Participa ativamente das reuniões da equipe
-
-**Autonomia:** Baixa  
-**Impacto:** Pontual
-
----
-
-### 4.3 Júnior II
-
-**Perfil geral:** Execução com entendimento.
-
-- Executa tarefas de baixa a média complexidade
 - Demonstra entendimento do propósito das tarefas
+- Planeja o próprio trabalho dentro de escopos definidos
 - Solicita ajuda de forma objetiva
 - Começa a sugerir melhorias pontuais
 
 **Autonomia:** Baixa a média  
-**Impacto:** Componentes específicos
+**Impacto:** Componentes específicos  
+**Supervisor:** Sênior
 
 ---
 
-### 4.4 Júnior III
-
-**Perfil geral:** Confiabilidade e consistência.
-
-- Executa tarefas de média complexidade com qualidade
-- Planeja o próprio trabalho dentro de escopos definidos
-- Identifica problemas antes que se tornem críticos
-
-**Autonomia:** Média  
-**Impacto:** Partes relevantes do projeto
-
----
-
-### 4.5 Pleno I
+### 4.3 Pleno I
 
 **Perfil geral:** Execução independente.
 
-- Apoia estagiários e juniores mais novos
-- Atua com autonomia em tarefas de média complexidade
+- Apoia estagiários
+- Atua com autonomia em tarefas de média e alta complexidade
 - Considera impactos do próprio trabalho em outras áreas
 - Propõe soluções alinhadas às restrições do projeto
 - Entrega com previsibilidade e qualidade
 
 **Autonomia:** Média a alta  
-**Impacto:** Funcionalidades completas
+**Impacto:** Funcionalidades completas  
+**Supervisor:** Líder
 
 ---
 
-### 4.6 Pleno II
+### 4.4 Pleno II
 
 **Perfil geral:** Otimização e referência técnica.
 
+- Atua como referência para níveis júnior
 - Executa tarefas complexas de forma independente
+- Entende o projeto de forma global
 - Melhora processos e pipelines existentes
 - Antecipa riscos técnicos ou criativos
-- Atua como referência para níveis júnior
 
 **Autonomia:** Alta  
-**Impacto:** Sistemas centrais
+**Impacto:** Sistemas centrais  
+**Supervisor:** Líder
 
 ---
 
-### 4.7 Pleno III
-
-**Perfil geral:** Visão sistêmica do projeto.
-
-- Entende o projeto de forma global
-- Atua na definição de escopo e prioridades
-- Resolve problemas ambíguos ou mal definidos
-- Lidera frentes, módulos ou subsistemas
-
-**Autonomia:** Alta  
-**Impacto:** Estrutural
-
----
-
-### 4.8 Pleno IV
+### 4.5 Sênior
 
 **Perfil geral:** Liderança técnica e funcional.
 
-- Define padrões, boas práticas e diretrizes internas
+- Mentora ativamente membros menos experientes
+- Lidera frentes, módulos ou subsistemas
+- Atua na definição de escopo e prioridades
 - Revisa e valida trabalho de outros membros
 - Atua como ponte entre áreas do projeto
-- Mentora ativamente membros menos experientes
 
 **Autonomia:** Muito alta  
-**Impacto:** Amplo e contínuo
+**Impacto:** Amplo  
+**Supervisor:** Líder
 
 ---
 
-### 4.9 Sênior
+### 4.6 Líder
 
 **Perfil geral:** Direção e sustentabilidade do projeto.
 
-- Define diretrizes técnicas, criativas e metodológicas
+- Define diretrizes técnicas, padrões e boas práticas
 - Toma decisões críticas de alto impacto
 - Atua diretamente na formação da equipe
 - Antecipa riscos de longo prazo
 - Representa a área e o projeto institucionalmente
 
-**Autonomia:** Total  
-**Impacto:** Global
+**Autonomia:** Muito alta  
+**Impacto:** Global  
+**Supervisor:** Coordenador Geral
 
 ---
 
@@ -316,7 +290,7 @@ A progressão de nível no GameLab considera:
 - Comunicação e trabalho em equipe
 - Compromisso com prazos e documentação
 
-A avaliação é realizada pela **coordenação do GameLab**, podendo envolver líderes de projeto e orientadores.
+A avaliação é realizada pela **Coordenação do Geral**, envolvendo os líderes da área.
 
 ---
 
