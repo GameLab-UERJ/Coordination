@@ -1,41 +1,33 @@
 graph TD
     COORD[Coordenador Geral]
 
-    COORD --> PA[Ciclo Infinito]
-    COORD --> PB[Loot & Lunch ]
+    COORD --> LPRO[Líder de Programação ]
+    COORD --> LCRI[Líder Criativo ]
+    COORD --> LART[Líder de Arte ]
+    COORD --> LCOM[Líder de Comunicação ]
+    COORD --> LTEST[Líder de QA e Teste ]
 
-    %% Ciclo Infinito
-    PA --> PALP[Coordenador de Ciclo Infinito]
-
-    PALP --> PAPL[Líder de Programação ]
-    PAPL --> PAPROG[Programadores]
-
-    PALP --> PADES[Líder Criativo ]
-    PADES --> PAGD[Game Designer]
-    PADES --> PALD[Level Designer]
-    PADES --> PAUX[UX / Narrativa]
-
-    PALP --> PAART[Líder de Arte ]
-    PAART --> PAA2D[Artista 2D]
-    PAART --> PAA3D[Artista 3D]
-    PAART --> PAANIM[Animador]
-    PAART --> PAUI[UI Artist]
-    PAART --> PAAUD[Áudio]
+    %% Programação
+    LPRO[Líder de Programação ] --> PROGSENIOR[Programador Sênior]
+    LPRO[Líder de Programação ] --> PROGPLENO[Programador Pleno]
     
-    %% Loot & Lunch 
-    PB --> PBLP[Coordenador de Loot & Lunch ]
-
-    PBLP --> PBPL[Líder de Programação ]
-    PBPL --> PBPROG[Programadores]
-
-    PBLP --> PBDES[Líder Criativo ]
-    PBDES --> PBGD[Game Designer]
-    PBDES --> PBLD[Level Designer]
-    PBDES --> PBUX[UX / Narrativa]
-
-    PBLP --> PBART[Líder de Arte ]
-    PBART --> PBA2D[Artista 2D]
-    PBART --> PBA3D[Artista 3D]
-    PBART --> PBANIM[Animador]
-    PBART --> PBUI[UI Artist]
-    PBART --> PBAUD[Áudio]
+    %% Criativo
+    LCRI --> GAMEDESIGN[Game Designer ]
+    LCRI --> LEVELDESIGN[Level Designer ]
+    LCRI --> UIDESIGN[UI/UX Designer ]
+    
+    %% Arte
+    LART --> ARTPIXEL[Artista Pixel Art]
+    LART --> ART2D[Artista Digital]
+    LART --> ARTUI[Artista UI/UX]
+    LART --> ART3D[Modelador 3D]
+    LART --> ARTANIM[ANIMADOR]
+    
+    %% Comunicação
+    LCOM --> COMREDE[Comunicador Rede Social]
+    LCOM --> COMBLOG[Comunicador Blogs]
+    LCOM --> COMINST[Comunicador Institucional]
+    
+    %% QA e Teste
+    LTEST --> TESTER[Testador]
+    

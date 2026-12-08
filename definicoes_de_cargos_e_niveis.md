@@ -19,13 +19,13 @@ Este documento estabelece as **definições oficiais de cargos e níveis de atua
 Os projetos do GameLab podem conter, entre outros, os seguintes cargos:
 
 - Programador(a)
+- Artista
 - Game Designer
 - Level Designer
-- UI/UX Designer
-- Sound Designer
-- Artista 2D
-- Animador(a)
+- Comunicador(a)
+- Designer de Som
 - Músico(a)
+- Testador(a)
 
 > Observação: um mesmo membro pode acumular cargos, desde que as responsabilidades estejam claramente definidas, a carga horária esteja de acordo e aprovadas pela coordenação do laboratório.
 
@@ -40,11 +40,11 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 ### 3.1 Programador(a)
 
 **Responsabilidades principais**
-- Implementar mecânicas, sistemas e funcionalidades do jogo conforme o Game Design Document (GDD)
+- **Implementar mecânicas, sistemas e funcionalidades do jogo conforme o Game Design Document (GDD)**
 - Desenvolver sistemas centrais (movimentação, combate, IA, câmera, UI, persistência, etc.)
 - Integrar arte, animações, efeitos sonoros e música ao motor de jogo
 - Garantir estabilidade, performance e correção de erros
-- Manter organização, versionamento (Git) e documentação do código
+- **Manter organização, versionamento (Git) e documentação do código**
 
 **Responsabilidades complementares**
 - Criar ferramentas internas ou scripts de apoio
@@ -53,11 +53,26 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 
 ---
 
-### 3.2 Game Designer
+### 3.2 Artista
+
+**Responsabilidades principais**
+- Criar a identidade visual do jogo
+- **Produzir sprites, tilesets, ícones e cenários**
+- Definir paleta de cores e estilo artístico
+- Garantir consistência visual dos assets
+
+**Responsabilidades complementares**
+- Trabalhar com Level Design na criação de cenários
+- Ajustar assets conforme restrições técnicas
+- Organizar e documentar assets visuais
+
+---
+
+### 3.3 Game Designer
 
 **Responsabilidades principais**
 - Definir a visão geral do jogo e a experiência do jogador
-- Criar, manter e atualizar o Game Design Document (GDD)
+- **Criar, manter e atualizar o Game Design Document (GDD)**
 - Definir regras, mecânicas, sistemas, progressão, inimigos, NPCs, entre outros
 - Balancear dificuldade, ritmo e recompensas
 - Validar se o jogo atende aos objetivos do projeto
@@ -69,10 +84,10 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 
 ---
 
-### 3.3 Level Designer
+### 3.4 Level Designer
 
 **Responsabilidades principais**
-- Projetar níveis, fases e mapas jogáveis
+- **Projetar níveis, fases e mapas jogáveis**
 - Definir fluxo do jogador, desafios e pontos de interesse
 - Criar, manter e atualizar o Level Design Document (LDD)
 - Trabalhar pacing, curva de aprendizado e progressão
@@ -82,28 +97,26 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 - Ajustar níveis com base em playtests
 - Trabalhar em conjunto com Game Design e Arte
 - Documentar layouts e decisões de fase
-
+  
 ---
 
-### 3.4 UI/UX Designer
+### 3.5 Comunicador
 
 **Responsabilidades principais**
-- Projetar interfaces (menus, HUD, telas de feedback)
-- Garantir usabilidade, clareza e acessibilidade
-- Criar wireframes, fluxos e mockups
-- Definir padrões visuais e interativos da interface
+- **Criar postagens em redes sociais e sites oficiais**
+- Divulgar eventos, cursos e jogos desenvolvidos
+- Compilar feedbacks de usuários
+- Firmar parcerias existentes e buscar novas parcerias.
 
 **Responsabilidades complementares**
-- Testar usabilidade com usuários
-- Ajustar interfaces com base em feedback
-- Trabalhar com Programação na implementação da UI
+- Planejar campanhas de marketing
 
 ---
 
-### 3.5 Sound Designer
+### 3.6 Designer de Som
 
 **Responsabilidades principais**
-- Criar efeitos sonoros para ações, ambientes e feedbacks
+- **Criar efeitos sonoros para ações, ambientes e feedbacks**
 - Definir identidade sonora do jogo
 - Garantir coerência entre som e jogabilidade
 - Trabalhar timing e impacto sonoro
@@ -115,40 +128,10 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 
 ---
 
-### 3.6 Artista 2D (incluindo Pixel Art)
+### 3.7 Músico(a)
 
 **Responsabilidades principais**
-- Criar a identidade visual 2D do jogo
-- Produzir sprites, tilesets, ícones e cenários
-- Definir paleta de cores e estilo artístico
-- Garantir consistência visual dos assets
-
-**Responsabilidades complementares**
-- Trabalhar com Level Design na criação de cenários
-- Ajustar assets conforme restrições técnicas
-- Organizar e documentar assets visuais
-
----
-
-### 3.7 Animador(a)
-
-**Responsabilidades principais**
-- Buscar/Criar animações de personagens, inimigos e objetos
-- Garantir clareza visual, fluidez e leitura das ações
-- Trabalhar timing, antecipação e feedback visual
-- Adaptar animações ao estilo artístico do projeto
-
-**Responsabilidades complementares**
-- Ajustar animações com base em testes de jogabilidade
-- Trabalhar com Programação na integração das animações
-- Documentar estados e transições animadas
-
----
-
-### 3.8 Músico(a)
-
-**Responsabilidades principais**
-- Encontrar/Compor trilhas sonoras originais para o jogo
+- **Encontrar/Compor trilhas sonoras originais para o jogo**
 - Definir identidade musical e atmosfera
 - Produzir músicas para diferentes estados do jogo
 - Criar loops musicais suaves e coerentes
@@ -160,21 +143,38 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 
 ---
 
+### 3.8 Testador(a)
+
+**Responsabilidades principais**
+- Testar novas versões de jogos lançados em busca de bugs e pontos de melhoria.
+- Compartilhar com a equipe os pontos de melhoria encontrados.
+
+**Responsabilidades complementares**
+- .
+
+---
+
 ## 4. Estrutura de Níveis
 
 Todos os cargos seguem a mesma **escala de níveis**, que representa o grau de autonomia, impacto e responsabilidade do membro dentro do projeto:
 
 - Estagiário(a)
-- Júnior I
-- Júnior II
-- Júnior III
-- Pleno I
-- Pleno II
-- Pleno III
-- Pleno IV
+- Júnior 
+- Pleno 
 - Sênior
+- Líder
 
-A progressão de nível não é automática e depende de resultado em prova de nivelamento semestral, ou indicação por supervisor através de **avaliação técnica, comportamental e de impacto no projeto**
+A progressão de nível não é automática e depende de resultado em prova de nivelamento, ou indicação por supervisor através de **avaliação técnica, comportamental e de impacto no projeto**
+
+```mermaid
+graph TD
+    LTEST[Líder] --> TESTESENIOR[Sênior]
+    LTEST --> TESTEPLENO[Pleno]
+    
+    TESTESENIOR  --> TESTEJUNIOR[Júnior]
+    TESTEPLENO   --> TESTEESTAGIO[Estagiário]
+    
+```
 
 ---
 
@@ -182,127 +182,95 @@ A progressão de nível não é automática e depende de resultado em prova de n
 
 **Perfil geral:** Formação inicial e aprendizado orientado.
 
-- Executa tarefas simples e bem delimitadas
-- Atua sempre sob supervisão direta
 - Aprende ferramentas, pipeline e processos do GameLab
+- Executa tarefas simples e bem delimitadas sob supervisão direta
 - Participa das reuniões principalmente para aprendizado
 - Não toma decisões técnicas ou criativas relevantes
 
 **Autonomia:** Muito baixa  
-**Impacto:** Baixo e supervisionado
+**Impacto:** Baixo e supervisionado  
+**Supervisor:** Pleno
 
 ---
 
-### 4.2 Júnior I
+### 4.2 Júnior
 
 **Perfil geral:** Execução guiada.
 
-- Executa tarefas simples de forma consistente
+- Executa tarefas simples de forma consistente e de baixa complexidade
 - Compreende o fluxo básico de trabalho
-- Necessita de instruções claras e revisões frequentes
-- Participa ativamente das reuniões da equipe
-
-**Autonomia:** Baixa  
-**Impacto:** Pontual
-
----
-
-### 4.3 Júnior II
-
-**Perfil geral:** Execução com entendimento.
-
-- Executa tarefas de baixa a média complexidade
 - Demonstra entendimento do propósito das tarefas
+- Planeja o próprio trabalho dentro de escopos definidos
 - Solicita ajuda de forma objetiva
 - Começa a sugerir melhorias pontuais
 
 **Autonomia:** Baixa a média  
-**Impacto:** Componentes específicos
+**Impacto:** Componentes específicos  
+**Supervisor:** Sênior
 
 ---
 
-### 4.4 Júnior III
-
-**Perfil geral:** Confiabilidade e consistência.
-
-- Executa tarefas de média complexidade com qualidade
-- Planeja o próprio trabalho dentro de escopos definidos
-- Identifica problemas antes que se tornem críticos
-
-**Autonomia:** Média  
-**Impacto:** Partes relevantes do projeto
-
----
-
-### 4.5 Pleno I
+### 4.3 Pleno I
 
 **Perfil geral:** Execução independente.
 
-- Apoia estagiários e juniores mais novos
-- Atua com autonomia em tarefas de média complexidade
+- Apoia estagiários
+- Atua com autonomia em tarefas de média e alta complexidade
 - Considera impactos do próprio trabalho em outras áreas
 - Propõe soluções alinhadas às restrições do projeto
 - Entrega com previsibilidade e qualidade
 
 **Autonomia:** Média a alta  
-**Impacto:** Funcionalidades completas
+**Impacto:** Funcionalidades completas  
+**Supervisor:** Líder
 
 ---
 
-### 4.6 Pleno II
+### 4.4 Pleno II
 
 **Perfil geral:** Otimização e referência técnica.
 
+- Atua como referência para níveis júnior
 - Executa tarefas complexas de forma independente
+- Entende o projeto de forma global
 - Melhora processos e pipelines existentes
 - Antecipa riscos técnicos ou criativos
-- Atua como referência para níveis júnior
 
 **Autonomia:** Alta  
-**Impacto:** Sistemas centrais
+**Impacto:** Sistemas centrais  
+**Supervisor:** Líder
 
 ---
 
-### 4.7 Pleno III
-
-**Perfil geral:** Visão sistêmica do projeto.
-
-- Entende o projeto de forma global
-- Atua na definição de escopo e prioridades
-- Resolve problemas ambíguos ou mal definidos
-- Lidera frentes, módulos ou subsistemas
-
-**Autonomia:** Alta  
-**Impacto:** Estrutural
-
----
-
-### 4.8 Pleno IV
+### 4.5 Sênior
 
 **Perfil geral:** Liderança técnica e funcional.
 
-- Define padrões, boas práticas e diretrizes internas
+- Mentora ativamente membros menos experientes
+- Lidera frentes, módulos ou subsistemas
+- Atua na definição de escopo e prioridades
 - Revisa e valida trabalho de outros membros
 - Atua como ponte entre áreas do projeto
-- Mentora ativamente membros menos experientes
 
 **Autonomia:** Muito alta  
-**Impacto:** Amplo e contínuo
+**Impacto:** Amplo  
+**Supervisor:** Líder
 
 ---
 
-### 4.9 Sênior
+### 4.6 Líder
 
 **Perfil geral:** Direção e sustentabilidade do projeto.
 
-- Define diretrizes técnicas, criativas e metodológicas
+- Define diretrizes técnicas, padrões e boas práticas
 - Toma decisões críticas de alto impacto
 - Atua diretamente na formação da equipe
 - Antecipa riscos de longo prazo
 - Representa a área e o projeto institucionalmente
 
-**Autonomia:** Total  
-**Impacto:** Global
+**Autonomia:** Muito alta  
+**Impacto:** Global  
+**Supervisor:** Coordenador Geral
 
 ---
 
@@ -316,13 +284,50 @@ A progressão de nível no GameLab considera:
 - Comunicação e trabalho em equipe
 - Compromisso com prazos e documentação
 
-A avaliação é realizada pela **coordenação do GameLab**, podendo envolver líderes de projeto e orientadores.
+A avaliação é realizada pela **Coordenação do Geral**, envolvendo os líderes da área.
 
 ---
 
 ## 6. Estrutura de Liderança e Coordenação
 
 Esta seção define as atribuições dos cargos de **coordenação e liderança** nos projetos do GameLab, conforme a hierarquia organizacional adotada pelo laboratório para projetos autorais. Esses cargos possuem caráter **formativo, organizacional e estratégico**, sendo responsáveis por garantir o alinhamento entre objetivos acadêmicos, técnicos e criativos dos projetos.
+
+```mermaid
+graph TD
+    COORD[Coordenador Geral]
+
+    COORD --> LPRO[Líder de Programação ]
+    COORD --> LCRI[Líder Criativo ]
+    COORD --> LART[Líder de Arte ]
+    COORD --> LCOM[Líder de Comunicação ]
+    COORD --> LTEST[Líder de QA e Teste ]
+
+    %% Programação
+    LPRO[Líder de Programação ] --> PROGSENIOR[Programador Sênior]
+    LPRO[Líder de Programação ] --> PROGPLENO[Programador Pleno]
+    
+    %% Criativo
+    LCRI --> GAMEDESIGN[Game Designer ]
+    LCRI --> LEVELDESIGN[Level Designer ]
+    LCRI --> UIDESIGN[UI/UX Designer ]
+    LCRI --> SOMDESIGN[Sound Designer ]
+    
+    %% Arte
+    LART --> ARTPIXEL[Artista Pixel Art]
+    LART --> ART2D[Artista Digital]
+    LART --> ART3D[Modelador 3D]
+    LART --> ARTSOM[Músico]
+    LART --> ARTESCRITOR[Escritor]
+    
+    %% Comunicação
+    LCOM --> COMREDE[Comunicador Rede Social]
+    LCOM --> COMBLOG[Comunicador Blogs]
+    LCOM --> COMINST[Comunicador Institucional]
+    
+    %% QA e Teste
+    LTEST --> TESTER[Testador]
+    
+```
 
 ### 6.1. Coordenador(a) Geral
 
@@ -340,24 +345,7 @@ Esta seção define as atribuições dos cargos de **coordenação e liderança*
 
 ---
 
-### 6.2. Coordenador(a) de Projeto
-
-**Função:** Responsável pela coordenação geral de um projeto específico do laboratório.
-
-**Atribuições:**
-
-- Planejar e gerenciar o desenvolvimento do projeto como um todo
-- Garantir alinhamento entre programação, arte e design
-- Definir metas, marcos e prioridades do projeto
-- Organizar reuniões gerais do projeto
-- Acompanhar o desempenho dos líderes de área
-- Reportar progresso, riscos e necessidades ao Coordenador do Laboratório
-- Zelar pela documentação do projeto
-- Garantir a coerência criativa e técnica do jogo
-
----
-
-### 6.3. Líder de Programação
+### 6.2. Líder de Programação
 
 **Função:** Responsável pela liderança técnica da equipe de desenvolvimento de software.
 
@@ -373,7 +361,7 @@ Esta seção define as atribuições dos cargos de **coordenação e liderança*
 
 ---
 
-### 6.4. Líder Criativo
+### 6.3. Líder Criativo
 
 **Função:** Responsável pela visão criativa e conceitual do projeto.
 
@@ -389,7 +377,7 @@ Esta seção define as atribuições dos cargos de **coordenação e liderança*
 
 ---
 
-### 6.5. Líder de Arte
+### 6.4. Líder de Arte
 
 **Função:** Responsável pela direção artística e visual do projeto.
 
@@ -405,15 +393,27 @@ Esta seção define as atribuições dos cargos de **coordenação e liderança*
 
 ---
 
-## 7. Relação Hierárquica e Fluxo de Comunicação
+### 6.5. Líder de Comunicação
 
-- Coordenador(a) Geral supervisiona Coordenadores de Projeto
-- Coordenador de Projeto supervisiona Líderes de Programação, Criativo e de Arte
-- Líder coordena sua respectiva equipe técnica/criativa
+**Função:** Responsável pela comunicação intra-institucional e com a comunidade externa.
+
+**Atribuições:**
+
+- .
 
 ---
 
-## 8. Disposições Finais
+### 6.6. Líder de QA e Teste
+
+**Função:** Responsável pela Testagem dos jogos produzidos e pela garantia da qualidade dos mesmos.
+
+**Atribuições:**
+
+- .
+
+---
+
+## 7. Disposições Finais
 
 Este documento serve como **referência oficial** para organização interna do GameLab, podendo ser atualizado conforme a evolução do laboratório, dos projetos e das diretrizes acadêmicas.
 
