@@ -316,7 +316,8 @@ graph TD
     LART --> ART2D[Artista Digital]
     LART --> ARTUI[Artista UI/UX]
     LART --> ART3D[Modelador 3D]
-    LART --> ARTANIM[ANIMADOR]
+    LART --> ARTANIM[Animador]
+    LART --> ARTSOM[Líder de Som e Música]
     
     %% Comunicação
     LCOM --> COMREDE[Comunicador Rede Social]
