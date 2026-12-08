@@ -292,6 +292,42 @@ A avaliação é realizada pela **Coordenação do Geral**, envolvendo os líder
 
 Esta seção define as atribuições dos cargos de **coordenação e liderança** nos projetos do GameLab, conforme a hierarquia organizacional adotada pelo laboratório para projetos autorais. Esses cargos possuem caráter **formativo, organizacional e estratégico**, sendo responsáveis por garantir o alinhamento entre objetivos acadêmicos, técnicos e criativos dos projetos.
 
+```mermaid
+graph TD
+    COORD[Coordenador Geral]
+
+    COORD --> LPRO[Líder de Programação ]
+    COORD --> LCRI[Líder Criativo ]
+    COORD --> LART[Líder de Arte ]
+    COORD --> LCOM[Líder de Comunicação ]
+    COORD --> LTEST[Líder de QA e Teste ]
+
+    %% Programação
+    LPRO[Líder de Programação ] --> PROGSENIOR[Programador Sênior]
+    LPRO[Líder de Programação ] --> PROGPLENO[Programador Pleno]
+    
+    %% Criativo
+    LCRI --> GAMEDESIGN[Game Designer ]
+    LCRI --> LEVELDESIGN[Level Designer ]
+    LCRI --> UIDESIGN[UI/UX Designer ]
+    
+    %% Arte
+    LART --> ARTPIXEL[Artista Pixel Art]
+    LART --> ART2D[Artista Digital]
+    LART --> ARTUI[Artista UI/UX]
+    LART --> ART3D[Modelador 3D]
+    LART --> ARTANIM[ANIMADOR]
+    
+    %% Comunicação
+    LCOM --> COMREDE[Comunicador Rede Social]
+    LCOM --> COMBLOG[Comunicador Blogs]
+    LCOM --> COMINST[Comunicador Institucional]
+    
+    %% QA e Teste
+    LTEST --> TESTER[Testador]
+    
+```
+
 ### 6.1. Coordenador(a) Geral
 
 **Função:** Responsável máximo pela gestão acadêmica, administrativa e estratégica do laboratório.
