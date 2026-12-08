@@ -19,13 +19,13 @@ Este documento estabelece as **definições oficiais de cargos e níveis de atua
 Os projetos do GameLab podem conter, entre outros, os seguintes cargos:
 
 - Programador(a)
+- Artista
 - Game Designer
 - Level Designer
-- UI/UX Designer
-- Sound Designer
-- Artista 2D
-- Animador(a)
+- Comunicador(a)
+- Designer de Som
 - Músico(a)
+- Testador(a)
 
 > Observação: um mesmo membro pode acumular cargos, desde que as responsabilidades estejam claramente definidas, a carga horária esteja de acordo e aprovadas pela coordenação do laboratório.
 
@@ -40,11 +40,11 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 ### 3.1 Programador(a)
 
 **Responsabilidades principais**
-- Implementar mecânicas, sistemas e funcionalidades do jogo conforme o Game Design Document (GDD)
+- **Implementar mecânicas, sistemas e funcionalidades do jogo conforme o Game Design Document (GDD)**
 - Desenvolver sistemas centrais (movimentação, combate, IA, câmera, UI, persistência, etc.)
 - Integrar arte, animações, efeitos sonoros e música ao motor de jogo
 - Garantir estabilidade, performance e correção de erros
-- Manter organização, versionamento (Git) e documentação do código
+- **Manter organização, versionamento (Git) e documentação do código**
 
 **Responsabilidades complementares**
 - Criar ferramentas internas ou scripts de apoio
@@ -53,11 +53,26 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 
 ---
 
-### 3.2 Game Designer
+### 3.2 Artista
+
+**Responsabilidades principais**
+- Criar a identidade visual do jogo
+- **Produzir sprites, tilesets, ícones e cenários**
+- Definir paleta de cores e estilo artístico
+- Garantir consistência visual dos assets
+
+**Responsabilidades complementares**
+- Trabalhar com Level Design na criação de cenários
+- Ajustar assets conforme restrições técnicas
+- Organizar e documentar assets visuais
+
+---
+
+### 3.3 Game Designer
 
 **Responsabilidades principais**
 - Definir a visão geral do jogo e a experiência do jogador
-- Criar, manter e atualizar o Game Design Document (GDD)
+- **Criar, manter e atualizar o Game Design Document (GDD)**
 - Definir regras, mecânicas, sistemas, progressão, inimigos, NPCs, entre outros
 - Balancear dificuldade, ritmo e recompensas
 - Validar se o jogo atende aos objetivos do projeto
@@ -69,10 +84,10 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 
 ---
 
-### 3.3 Level Designer
+### 3.4 Level Designer
 
 **Responsabilidades principais**
-- Projetar níveis, fases e mapas jogáveis
+- **Projetar níveis, fases e mapas jogáveis**
 - Definir fluxo do jogador, desafios e pontos de interesse
 - Criar, manter e atualizar o Level Design Document (LDD)
 - Trabalhar pacing, curva de aprendizado e progressão
@@ -82,28 +97,26 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 - Ajustar níveis com base em playtests
 - Trabalhar em conjunto com Game Design e Arte
 - Documentar layouts e decisões de fase
-
+  
 ---
 
-### 3.4 UI/UX Designer
+### 3.5 Comunicador
 
 **Responsabilidades principais**
-- Projetar interfaces (menus, HUD, telas de feedback)
-- Garantir usabilidade, clareza e acessibilidade
-- Criar wireframes, fluxos e mockups
-- Definir padrões visuais e interativos da interface
+- **Criar postagens em redes sociais e sites oficiais**
+- Divulgar eventos, cursos e jogos desenvolvidos
+- Compilar feedbacks de usuários
+- Firmar parcerias existentes e buscar novas parcerias.
 
 **Responsabilidades complementares**
-- Testar usabilidade com usuários
-- Ajustar interfaces com base em feedback
-- Trabalhar com Programação na implementação da UI
+- Planejar campanhas de marketing
 
 ---
 
-### 3.5 Sound Designer
+### 3.6 Designer de Som
 
 **Responsabilidades principais**
-- Criar efeitos sonoros para ações, ambientes e feedbacks
+- **Criar efeitos sonoros para ações, ambientes e feedbacks**
 - Definir identidade sonora do jogo
 - Garantir coerência entre som e jogabilidade
 - Trabalhar timing e impacto sonoro
@@ -115,40 +128,10 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 
 ---
 
-### 3.6 Artista 2D (incluindo Pixel Art)
+### 3.7 Músico(a)
 
 **Responsabilidades principais**
-- Criar a identidade visual 2D do jogo
-- Produzir sprites, tilesets, ícones e cenários
-- Definir paleta de cores e estilo artístico
-- Garantir consistência visual dos assets
-
-**Responsabilidades complementares**
-- Trabalhar com Level Design na criação de cenários
-- Ajustar assets conforme restrições técnicas
-- Organizar e documentar assets visuais
-
----
-
-### 3.7 Animador(a)
-
-**Responsabilidades principais**
-- Buscar/Criar animações de personagens, inimigos e objetos
-- Garantir clareza visual, fluidez e leitura das ações
-- Trabalhar timing, antecipação e feedback visual
-- Adaptar animações ao estilo artístico do projeto
-
-**Responsabilidades complementares**
-- Ajustar animações com base em testes de jogabilidade
-- Trabalhar com Programação na integração das animações
-- Documentar estados e transições animadas
-
----
-
-### 3.8 Músico(a)
-
-**Responsabilidades principais**
-- Encontrar/Compor trilhas sonoras originais para o jogo
+- **Encontrar/Compor trilhas sonoras originais para o jogo**
 - Definir identidade musical e atmosfera
 - Produzir músicas para diferentes estados do jogo
 - Criar loops musicais suaves e coerentes
@@ -157,6 +140,17 @@ As seções a seguir definem as atribuições oficiais de cada cargo nos projeto
 - Ajustar mixagem e volume
 - Trabalhar em conjunto com Sound Design
 - Revisar trilhas com base em feedback do time
+
+---
+
+### 3.8 Testador(a)
+
+**Responsabilidades principais**
+- Testar novas versões de jogos lançados em busca de bugs e pontos de melhoria.
+- Compartilhar com a equipe os pontos de melhoria encontrados.
+
+**Responsabilidades complementares**
+- .
 
 ---
 
