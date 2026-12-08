@@ -344,24 +344,7 @@ graph TD
 
 ---
 
-### 6.2. Coordenador(a) de Projeto
-
-**Função:** Responsável pela coordenação geral de um projeto específico do laboratório.
-
-**Atribuições:**
-
-- Planejar e gerenciar o desenvolvimento do projeto como um todo
-- Garantir alinhamento entre programação, arte e design
-- Definir metas, marcos e prioridades do projeto
-- Organizar reuniões gerais do projeto
-- Acompanhar o desempenho dos líderes de área
-- Reportar progresso, riscos e necessidades ao Coordenador do Laboratório
-- Zelar pela documentação do projeto
-- Garantir a coerência criativa e técnica do jogo
-
----
-
-### 6.3. Líder de Programação
+### 6.2. Líder de Programação
 
 **Função:** Responsável pela liderança técnica da equipe de desenvolvimento de software.
 
@@ -377,7 +360,7 @@ graph TD
 
 ---
 
-### 6.4. Líder Criativo
+### 6.3. Líder Criativo
 
 **Função:** Responsável pela visão criativa e conceitual do projeto.
 
@@ -393,7 +376,7 @@ graph TD
 
 ---
 
-### 6.5. Líder de Arte
+### 6.4. Líder de Arte
 
 **Função:** Responsável pela direção artística e visual do projeto.
 
@@ -409,15 +392,27 @@ graph TD
 
 ---
 
-## 7. Relação Hierárquica e Fluxo de Comunicação
+### 6.5. Líder de Comunicação
 
-- Coordenador(a) Geral supervisiona Coordenadores de Projeto
-- Coordenador de Projeto supervisiona Líderes de Programação, Criativo e de Arte
-- Líder coordena sua respectiva equipe técnica/criativa
+**Função:** Responsável pela comunicação intra-institucional e com a comunidade externa.
+
+**Atribuições:**
+
+- .
 
 ---
 
-## 8. Disposições Finais
+### 6.6. Líder de QA e Teste
+
+**Função:** Responsável pela Testagem dos jogos produzidos e pela garantia da qualidade dos mesmos.
+
+**Atribuições:**
+
+- .
+
+---
+
+## 7. Disposições Finais
 
 Este documento serve como **referência oficial** para organização interna do GameLab, podendo ser atualizado conforme a evolução do laboratório, dos projetos e das diretrizes acadêmicas.
 
