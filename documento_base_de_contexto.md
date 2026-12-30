@@ -1,6 +1,6 @@
 # GameLab-UERJ --- Documento-base de contexto
 
-**Versão:** 1.0\
+**Versão:** 1.0.1\
 **Data de consolidação:** 30 de dezembro de 2026\
 **Finalidade:** registrar, em um único documento, o contexto
 institucional, acadêmico, tecnológico e estratégico conhecido sobre o
@@ -16,13 +16,20 @@ projetos, propostas, relatórios e conversas.
 
 ------------------------------------------------------------------------
 
+## Histórico de versões
+
+- **1.0.1 (30/12/2026):** atualização do nome oficial e da natureza institucional como UDT cadastrada no InovUERJ; inclusão dos horizontes estratégicos de 2 e 5 anos; atualização do histórico e do nome do jogo Drone Overflow (anteriormente Ultimate Irrigation); inclusão do jogo Mexidão e de sua relação com o projeto de extensão coordenado pelo professor Felipe.
+- **1.0:** primeira consolidação do contexto do GameLab-UERJ.
+
+---
+
 ## Resumo
 
-O **GameLab-UERJ** --- também referido como **Laboratório de
-Desenvolvimento de Jogos Digitais e Processos Gamificados** --- é uma
-iniciativa vinculada ao contexto do Departamento de Engenharia de
-Sistemas e Computação (DESC) da Universidade do Estado do Rio de Janeiro
-(UERJ). Sua proposta é articular desenvolvimento tecnológico, pesquisa,
+O **Laboratório de Desenvolvimento de Jogos Digitais e Processos
+Gamificados**, cuja abreviação/alcunha é **GameLab-UERJ**, é uma
+**Unidade de Desenvolvimento Tecnológico (UDT) cadastrada no InovUERJ**,
+vinculada à Universidade do Estado do Rio de Janeiro (UERJ) e ao
+contexto do Departamento de Engenharia de Sistemas e Computação (DESC). Sua proposta é articular desenvolvimento tecnológico, pesquisa,
 ensino e extensão por meio da criação de jogos digitais, jogos sérios,
 jogos educacionais, ferramentas de desenvolvimento e processos
 gamificados.
@@ -79,26 +86,21 @@ resultados já alcançados.
 
 ### 1.1. Nome e vínculo institucional
 
--   **Nome de uso:** GameLab-UERJ.
--   **Denominação descritiva também utilizada:** Laboratório de
-    Desenvolvimento de Jogos Digitais e Processos Gamificados.
--   **Instituição:** Universidade do Estado do Rio de Janeiro (UERJ).
--   **Contexto acadêmico:** Departamento de Engenharia de Sistemas e
-    Computação (DESC).
--   **Área de atuação:** desenvolvimento de jogos digitais, Engenharia
-    de Jogos, processos gamificados, computação, educação e tecnologias
-    interativas.
+- **Nome oficial:** **Laboratório de Desenvolvimento de Jogos Digitais e Processos Gamificados**.
+- **Abreviação/alcunha:** GameLab-UERJ.
+- **Natureza institucional:** Unidade de Desenvolvimento Tecnológico (UDT), cadastrada no InovUERJ.
+- **Instituição:** Universidade do Estado do Rio de Janeiro (UERJ).
+- **Contexto acadêmico:** Departamento de Engenharia de Sistemas e Computação (DESC).
+- **Área de atuação:** desenvolvimento de jogos digitais, Engenharia de Jogos, processos gamificados, computação, educação e tecnologias interativas.
 
-A denominação GameLab-UERJ é usada para identificar a iniciativa e seus
-projetos. A expressão "Laboratório de Desenvolvimento de Jogos Digitais
-e Processos Gamificados" explicita o escopo para documentos
-institucionais e propostas.
+O nome oficial deve ser utilizado em documentos institucionais. GameLab-UERJ é a forma abreviada e alcunha de uso corrente.
 
 ### 1.2. Propósito
 
-O GameLab busca criar um ambiente em que estudantes, pesquisadores,
-docentes e participantes externos possam colaborar no desenvolvimento de
-jogos e tecnologias relacionadas. O trabalho deve produzir
+Como Unidade de Desenvolvimento Tecnológico (UDT) cadastrada no
+InovUERJ, o GameLab busca criar um ambiente em que estudantes,
+pesquisadores, docentes e participantes externos possam colaborar no
+desenvolvimento de jogos e tecnologias relacionadas. O trabalho deve produzir
 simultaneamente:
 
 -   jogos e protótipos;
@@ -114,21 +116,16 @@ produtos culturais e tecnológicos, mas também podem ser objetos de
 pesquisa, instrumentos de ensino, ferramentas de extensão e meios de
 transferência de conhecimento.
 
-### 1.3. Visão de longo prazo
+### 1.3. Visão estratégica por horizonte
 
-A visão estratégica registrada é fortalecer a capacidade de produção de
-jogos digitais no Rio de Janeiro, com o GameLab-UERJ atuando como núcleo
-acadêmico, tecnológico e formador.
+A visão estratégica organiza-se em horizontes de curto, médio e longo prazo:
 
-Foram mencionados dois horizontes complementares:
+- **Curto prazo (2 anos):** consolidar os processos de recrutamento, retenção e evolução da aprendizagem dos estudantes integrantes do laboratório; publicar os jogos **Ciclo Infinito** e **Loot & Lunch**.
+- **Médio prazo (5 anos):** consolidar o GameLab-UERJ no âmbito da UERJ, fortalecendo sua atuação institucional, acadêmica e tecnológica.
+- **Longo prazo (cerca de 10 anos):** tornar o GameLab uma referência ou polo de produção de jogos no Rio de Janeiro.
+- **Longo prazo (cerca de 20 anos):** contribuir para expandir e fortalecer o mercado de desenvolvimento de jogos no estado.
 
--   **Em cerca de 10 anos:** tornar o GameLab uma referência ou polo de
-    produção de jogos no Rio de Janeiro.
--   **Em cerca de 20 anos:** contribuir para expandir e fortalecer o
-    mercado de desenvolvimento de jogos no estado.
-
-Esses horizontes representam objetivos de longo prazo e devem ser
-tratados como visão estratégica, não como compromissos já formalizados.
+Os horizontes de 2 e 5 anos são objetivos estratégicos de curto e médio prazo; os de 10 e 20 anos representam uma visão de transformação mais ampla. Devem ser tratados como metas e aspirações, não como resultados já alcançados.
 
 ### 1.4. Princípios de atuação
 
@@ -317,7 +314,18 @@ não apenas como uma etapa final de acabamento. Os requisitos concretos,
 as tecnologias assistivas e os critérios de avaliação precisam ser
 definidos a partir do levantamento com o público envolvido.
 
-### 3.5. Resultados e indicadores de extensão
+### 3.5. Projeto de extensão com o jogo Mexidão
+
+O jogo **Mexidão** está em desenvolvimento e é também o objeto principal de um projeto de extensão coordenado pelo professor Felipe. Em essência, trata-se de um jogo inspirado na estrutura de *Overcooked*, com temática brasileira:
+
+- personagens inspirados em figuras do folclore brasileiro;
+- cozinhas e ambientes associados a diferentes regiões do Brasil;
+- preparo e serviço de refeições típicas;
+- valorização da diversidade cultural e gastronômica brasileira por meio da experiência de jogo.
+
+O projeto articula desenvolvimento de jogos e extensão universitária. As atividades e os resultados extensionistas específicos devem ser descritos de acordo com o plano do projeto, sem presumir ações ou metas que ainda não tenham sido confirmadas.
+
+### 3.6. Resultados e indicadores de extensão
 
 Indicadores possíveis, alinhados às propostas discutidas:
 
@@ -398,34 +406,13 @@ Esses exemplos ajudam a discutir a integração entre conteúdo
 computacional e mecânicas de jogo, mas não devem ser tratados como
 equivalentes em objetivos, público ou resultados comerciais.
 
-### 4.4. Jogo inspirado em The Farmer Was Replaced e Human Resource Machine
+### 4.4. Drone Overflow: jogo de programação e algoritmos
 
-O GameLab possui ou está desenvolvendo um jogo com inspiração em **The
-Farmer Was Replaced**, mas com uma estrutura de progressão inspirada em
-**Human Resource Machine**.
+O jogo **Drone Overflow** é inspirado em **The Farmer Was Replaced** e utiliza uma estrutura de progressão inspirada em **Human Resource Machine**. Sua primeira versão foi chamada **Ultimate Irrigation**.
 
-Essa combinação oferece possibilidades de investigação sobre:
+O projeto surgiu como trabalho desenvolvido no contexto das bolsas de monitoria das disciplinas **Algoritmos Computacionais** e **Estruturas de Dados**. Foi apresentado na **Semana da Engenharia de 2026**.
 
--   ensino de programação por meio de mecânicas;
--   progressão incremental de conceitos;
--   decomposição de problemas;
--   abstração e pensamento computacional;
--   programação diegética;
--   design de níveis e sequenciamento de desafios;
--   motivação e engajamento;
--   avaliação de aprendizagem;
--   análise de estratégias e erros dos jogadores;
--   telemetria e learning analytics.
-
-Foram discutidas possibilidades de artigos sobre design do jogo,
-eficácia educacional, progressão e pensamento computacional, ferramentas
-ou linguagens de domínio específico, motivação e análise de dados de
-jogo.
-
-Uma estratégia sugerida foi planejar a coleta de telemetria desde o
-desenvolvimento e considerar previamente os requisitos éticos de
-experimentos com participantes. Estudos com pessoas devem seguir os
-procedimentos éticos aplicáveis à instituição e ao tipo de pesquisa.
+O jogo integra ensino e desenvolvimento de jogos: a programação e a resolução de problemas computacionais fazem parte da experiência de jogo, permitindo explorar conceitos de algoritmos e estruturas de dados em desafios progressivos.
 
 ### 4.5. Publicações científicas
 
@@ -739,6 +726,21 @@ e Loot & Lunch foram destacados como projetos comerciais, e também foi
 descrito o jogo de programação inspirado em The Farmer Was Replaced. É
 possível que as categorias e os recortes usados nas diferentes
 atualizações não sejam idênticos.
+
+#### Mexidão
+
+- Jogo em desenvolvimento e objeto principal de um projeto de extensão coordenado pelo professor Felipe.
+- Inspirado na estrutura de *Overcooked*, com identidade e temática brasileiras.
+- Apresenta personagens folclóricos, cozinhas regionais e preparo de refeições típicas.
+- Articula produção de um jogo digital com valorização da cultura e da gastronomia brasileiras e com os objetivos do projeto de extensão.
+
+#### Drone Overflow
+
+- Jogo de programação inspirado em *The Farmer Was Replaced*, com progressão inspirada em *Human Resource Machine*.
+- Sua primeira versão foi denominada **Ultimate Irrigation**.
+- Desenvolvido no contexto das bolsas de monitoria de **Algoritmos Computacionais** e **Estruturas de Dados**.
+- Apresentado na Semana da Engenharia de 2026.
+- Integra ensino, desenvolvimento de jogos e educação em computação.
 
 ### 7.2. Chamada de propostas de GDD
 
